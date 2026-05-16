@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tabla Informativa – Conceptos Clave</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy:  #0D3349;
+    --teal:  #0D7377;
+    --teal2: #14A085;
+    --gold:  #E8A838;
+    --white: #FFFFFF;
+    --light: #F0F7F7;
+    --gray:  #64748B;
+    --lgray: #E2EBF0;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Source Sans 3', sans-serif; background: #EFF4F7; min-height: 100vh; padding: 24px 16px; }
+  .page { max-width: 960px; margin: 0 auto; }
+
+  .header {
+    background: var(--navy);
+    border-radius: 14px 14px 0 0;
+    padding: 28px 36px;
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 12px;
+  }
+  .header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    color: var(--white);
+  }
+  .header h1 span { color: var(--gold); }
+  .header-info { text-align: right; }
+  .header-info p { font-size: 12px; color: #9BB8C9; line-height: 1.7; }
+  .header-info p b { color: var(--gold); }
+
+  .table-wrap {
+    background: var(--white);
+    border-radius: 0 0 14px 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,.08);
+  }
+
+  table { width: 100%; border-collapse: collapse; }
+  thead tr { background: var(--teal); }
+  thead th {
+    padding: 14px 18px;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--white);
+    letter-spacing: .5px;
+    text-align: left;
+    text-transform: uppercase;
+  }
+  thead th:first-child { width: 140px; }
+
+  tbody tr { border-bottom: 1px solid var(--lgray); transition: background .15s; }
+  tbody tr:hover { background: var(--light); }
+  tbody tr:last-child { border-bottom: none; }
+
+  td { padding: 18px; vertical-align: top; font-size: 13.5px; color: var(--gray); line-height: 1.65; }
+
+  .concept-cell {
+    display: flex; flex-direction: column; align-items: flex-start; gap: 8px;
+  }
+  .concept-emoji { font-size: 28px; }
+  .concept-name {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--navy);
+  }
+  .concept-tag {
+    font-size: 10px;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 10px;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+  }
+
+  .definition-cell { color: var(--navy); font-size: 14px; }
+  .definition-cell .highlight {
+    display: inline-block;
+    background: var(--light);
+    border-left: 3px solid var(--teal);
+    padding: 8px 12px;
+    margin-bottom: 8px;
+    border-radius: 0 6px 6px 0;
+    font-style: italic;
+    font-size: 13px;
+    color: var(--teal);
+    width: 100%;
+  }
+
+  .chars-list { list-style: none; padding: 0; }
+  .chars-list li { padding: 4px 0; }
+  .chars-list li::before { content: '▸ '; color: var(--teal2); font-weight: 700; }
+
+  .examples-cell .example-tag {
+    display: inline-block;
+    background: var(--lgray);
+    color: var(--navy);
+    font-size: 11.5px;
+    padding: 4px 10px;
+    border-radius: 12px;
+    margin: 3px 2px;
+    font-weight: 600;
+  }
+
+  .author-tag {
+    display: inline-block;
+    background: rgba(232,168,56,.15);
+    color: var(--gold);
+    border: 1px solid rgba(232,168,56,.3);
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 10px;
+    margin-top: 6px;
+  }
+
+  .footer {
+    text-align: center;
+    font-size: 11.5px;
+    color: var(--gray);
+    padding: 18px 0 4px;
+  }
+
+  @media (max-width: 640px) {
+    thead th:nth-child(3), td:nth-child(3) { display: none; }
+    .header { padding: 20px; }
+    .header-info { text-align: left; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="header">
+    <div>
+      <h1>Tabla Informativa<br><span>Conceptos Clave de la Evaluación Vocacional</span></h1>
+    </div>
+    <div class="header-info">
+      <p><b>Participante:</b> Danielaida Calcaño Espino</p>
+      <p><b>ID:</b> 100087048</p>
+      <p><b>Asignatura:</b> Prueba de Aptitudes e Intereses</p>
+      <p><b>Facilitadora:</b> Kania Pimentel · UAPA 2025</p>
+    </div>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Concepto</th>
+          <th>Definición y Descripción</th>
+          <th>Características Principales</th>
+          <th>Ejemplos / Aplicaciones</th>
+        </tr>
+      </thead>
+      <tbody>
+
+        <!-- INTERÉS PROFESIONAL -->
+        <tr>
+          <td>
+            <div class="concept-cell">
+              <span class="concept-emoji">🎯</span>
+              <span class="concept-name">Interés Profesional</span>
+              <span class="concept-tag" style="background:#FEF6E8; color:#C47A15;">Vocacional</span>
+            </div>
+          </td>
+          <td class="definition-cell">
+            <div class="highlight">"Patrón estable de preferencias hacia actividades, objetos o entornos ocupacionales específicos."</div>
+            Es la inclinación persistente que siente un individuo hacia determinadas actividades laborales o áreas de conocimiento. Se considera uno de los mejores predictores de la satisfacción y permanencia en una carrera. Se puede medir de dos formas: expresada (declaración verbal) e inventariada (instrumento psicométrico).
+            <div class="author-tag">Holland, Super, Strong</div>
+          </td>
+          <td>
+            <ul class="chars-list">
+              <li>Estabilidad relativa a través del tiempo</li>
+              <li>Influido por experiencias, cultura y familia</li>
+              <li>Puede ser consciente o inconsciente</li>
+              <li>Predictor de satisfacción laboral</li>
+              <li>Se clasifica en tipos (RIASEC de Holland)</li>
+            </ul>
+          </td>
+          <td class="examples-cell">
+            <span class="example-tag">Inventario de Holland (RIASEC)</span>
+            <span class="example-tag">Strong Interest Inventory</span>
+            <span class="example-tag">Kuder Preference Record</span>
+            <span class="example-tag">Orientación vocacional</span>
+            <span class="example-tag">Elección de carrera universitaria</span>
+          </td>
+        </tr>
+
+        <!-- APTITUD -->
+        <tr>
+          <td>
+            <div class="concept-cell">
+              <span class="concept-emoji">🧠</span>
+              <span class="concept-name">Aptitud</span>
+              <span class="concept-tag" style="background:#E8F4F0; color:#0D7377;">Cognitiva</span>
+            </div>
+          </td>
+          <td class="definition-cell">
+            <div class="highlight">"Capacidad potencial de un individuo para aprender o desempeñarse en una actividad específica con relativa facilidad."</div>
+            Las aptitudes son habilidades cognitivas, físicas o psicomotoras que determinan el potencial de un individuo para adquirir destrezas o conocimientos. A diferencia de los logros, miden lo que el individuo puede llegar a hacer, no lo que ya sabe. Pueden ser generales (inteligencia) o específicas (aptitud mecánica, musical, numérica).
+            <div class="author-tag">Thurstone, Carroll, Gardner</div>
+          </td>
+          <td>
+            <ul class="chars-list">
+              <li>Capacidad natural o adquirida</li>
+              <li>Predicen rendimiento futuro potencial</li>
+              <li>Se distinguen de los logros y conocimientos</li>
+              <li>Medibles con pruebas psicométricas</li>
+              <li>Tipos: verbal, numérica, espacial, mecánica</li>
+            </ul>
+          </td>
+          <td class="examples-cell">
+            <span class="example-tag">DAT – Differential Aptitude Tests</span>
+            <span class="example-tag">GATB – General Aptitude Test Battery</span>
+            <span class="example-tag">SAT / ACT</span>
+            <span class="example-tag">Pruebas de inteligencia (WAIS)</span>
+            <span class="example-tag">Selección de personal</span>
+          </td>
+        </tr>
+
+        <!-- AUTOCONCEPTO -->
+        <tr>
+          <td>
+            <div class="concept-cell">
+              <span class="concept-emoji">🪞</span>
+              <span class="concept-name">Autoconcepto</span>
+              <span class="concept-tag" style="background:#EEE8F8; color:#6B4FA0;">Psicosocial</span>
+            </div>
+          </td>
+          <td class="definition-cell">
+            <div class="highlight">"Percepción organizada y coherente que el individuo tiene de sí mismo, incluyendo sus capacidades, limitaciones, valores y roles."</div>
+            El autoconcepto vocacional es la aplicación de la imagen propia al contexto laboral: quién soy, cuáles son mis capacidades, qué me gusta hacer y dónde me veo en el futuro. Donald Super lo consideró el eje central del desarrollo vocacional. Se construye mediante la exploración de roles y la retroalimentación del entorno.
+            <div class="author-tag">Super, Rogers, Markus</div>
+          </td>
+          <td>
+            <ul class="chars-list">
+              <li>Se construye progresivamente desde la infancia</li>
+              <li>Incluye dimensiones académica, social y vocacional</li>
+              <li>Influye en las decisiones educativas y laborales</li>
+              <li>Puede ser positivo, negativo o ambivalente</li>
+              <li>Modificable con experiencias y retroalimentación</li>
+            </ul>
+          </td>
+          <td class="examples-cell">
+            <span class="example-tag">Teoría de Desarrollo de Carrera (Super)</span>
+            <span class="example-tag">Exploración vocacional en adolescencia</span>
+            <span class="example-tag">Talleres de autoconocimiento</span>
+            <span class="example-tag">Escala de Autoconcepto de Piers-Harris</span>
+            <span class="example-tag">Consejería vocacional</span>
+          </td>
+        </tr>
+
+        <!-- AUTOEFICACIA -->
+        <tr>
+          <td>
+            <div class="concept-cell">
+              <span class="concept-emoji">💪</span>
+              <span class="concept-name">Autoeficacia</span>
+              <span class="concept-tag" style="background:#FDE8E8; color:#C0392B;">Motivacional</span>
+            </div>
+          </td>
+          <td class="definition-cell">
+            <div class="highlight">"Creencia de un individuo en su propia capacidad para ejecutar conductas necesarias para producir resultados específicos." (Bandura, 1977)</div>
+            La autoeficacia vocacional se refiere a la confianza que una persona tiene en su capacidad para realizar tareas propias de una carrera u ocupación. Influye directamente en qué opciones vocacionales considera posibles, cuánto esfuerzo invierte y cuánto persiste ante los obstáculos. Es uno de los factores más importantes en la teoría cognitivo-social de la carrera (SCCT).
+            <div class="author-tag">Bandura, Lent, Hackett & Betz</div>
+          </td>
+          <td>
+            <ul class="chars-list">
+              <li>Creencia subjetiva, no capacidad objetiva</li>
+              <li>Específica para tareas o dominios concretos</li>
+              <li>Se forma por: logros, modelado, persuasión verbal</li>
+              <li>Alta autoeficacia → mayor exploración vocacional</li>
+              <li>Puede limitar opciones si es erroneamente baja</li>
+            </ul>
+          </td>
+          <td class="examples-cell">
+            <span class="example-tag">SCCT (Social Cognitive Career Theory)</span>
+            <span class="example-tag">Career Decision Self-Efficacy Scale</span>
+            <span class="example-tag">Intervenciones de orientación</span>
+            <span class="example-tag">Programas de mentoría vocacional</span>
+            <span class="example-tag">Autoeficacia matemática en mujeres</span>
+          </td>
+        </tr>
+
+      </tbody>
+    </table>
+  </div>
+
+  <div class="footer">
+    Tabla elaborada por Danielaida Calcaño Espino · ID 100087048 · UAPA 2025 · Psicología del Desarrollo I · Facilitadora: Kania Pimentel
+  </div>
+</div>
+</body>
+</html>
